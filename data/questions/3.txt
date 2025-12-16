@@ -1,0 +1,15 @@
+Hölmö kysymys 3A
+Oikein
+Väärin
+Väärin
+Väärin
+A
+B
+
+Hölmö kysymys 3B
+Oikein
+Väärin
+Väärin
+Väärin
+A
+B

@@ -1,0 +1,7 @@
+*.exe
+*.iso
+.vscode/
+build/
+data/src/
+data/dst/
+/WWtBaMPS2tool
